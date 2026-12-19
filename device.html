@@ -1,83 +1,60 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#030a06">
-<meta name="description" content="Identify your device and check iPear firmware compatibility.">
-<meta name="apple-mobile-web-app-title" content="iPear">
-<title>Device setup — iPear</title>
+<meta name="description" content="iPhone 4S hardware and browser compatibility for iPear firmware.">
+<title>Device compatibility — iPear</title>
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="shortcut icon" href="favicon.ico">
 <link rel="apple-touch-icon" sizes="114x114" href="icons/apple-touch-icon-114.png">
-<link rel="stylesheet" href="styles.css">
-<link rel="stylesheet" href="device.css">
+<link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="device.css">
 </head>
-<body>
-<main class="page">
+<body class="device-page">
+<main class="page device-shell">
 <header class="topbar">
-<div class="nav-side nav-left">DEVICE COMPATIBILITY</div>
-<a class="nav-brand" href="./" aria-label="iPear home">
-<svg class="pear-logo nav-pear" viewBox="0 0 320 360" aria-hidden="true">
-<path fill="#07180d" stroke="#8fffc0" stroke-opacity=".5" stroke-width="2" d="M160 93 C124 93 102 117 94 153 C86 187 78 207 55 239 C32 271 31 301 51 322 C71 344 112 353 160 353 C208 353 249 344 269 322 C289 301 288 271 265 239 C242 207 234 187 226 153 C218 117 196 93 160 93Z"/>
-<path fill="#10281a" d="M157 99 C154 78 161 58 178 42 C183 37 190 43 185 49 C172 63 169 80 174 100Z"/>
-<path fill="#0b2313" d="M153 54 C132 27 103 25 82 39 C97 63 126 75 153 64 C141 53 126 45 112 41 C129 41 145 47 153 54Z"/>
-</svg><span>iPear</span>
-</a>
-<div class="nav-side nav-right"><a href="install/">Install firmware</a> &nbsp; <a href="./">Home</a></div>
+<div class="nav-side nav-left">TARGET COMPATIBILITY</div>
+<a class="nav-brand" href="./" aria-label="iPear home"><img class="nav-pear" src="assets/ipear-mark.svg" alt=""><span>iPear</span></a>
+<nav class="nav-side nav-right" aria-label="Primary navigation"><a href="install/">Install</a><a href="./">Overview</a></nav>
 </header>
-<section class="device-intro">
-<p class="kicker">DEVICE SETUP</p>
-<h1>Identify your <span>iPhone.</span></h1>
-<p class="device-lead">Check what this browser can tell us, then verify the connected hardware before choosing firmware.</p>
-<p class="privacy-note"><strong>Privacy:</strong> browser details below are read locally and are not uploaded or stored.</p>
-</section>
-<section class="device-grid" aria-label="Device and firmware status">
+<section class="device-intro"><p class="kicker">DEVICE COMPATIBILITY</p><h1>Verify your <span>iPhone.</span></h1>
+<p class="device-lead">Browser details are useful clues. Exact product and board identity must be confirmed by a USB host bridge before firmware can be selected.</p></section>
+<section class="device-grid">
 <article class="device-card">
-<div class="card-heading"><div><p class="kicker">THIS BROWSER</p><h2>Device identification</h2></div><span class="state state-neutral" id="browser-state">Checking</span></div>
+<div class="card-heading"><div><p class="kicker">BROWSER REPORT</p><h2>Device information</h2></div><span class="state state-neutral" id="browser-state">Checking</span></div>
 <dl class="device-facts">
-<div><dt>Device family</dt><dd id="device-family">Checking browser…</dd></div>
+<div><dt>Device family</dt><dd id="device-family">Checking…</dd></div>
 <div><dt>Operating system</dt><dd id="device-os">—</dd></div>
-<div><dt>Display</dt><dd id="device-display">—</dd></div>
-<div><dt>Model certainty</dt><dd id="device-model">—</dd></div>
-<div><dt>Hardware identity</dt><dd id="device-hardware">Requires host bridge</dd></div>
+<div><dt>Screen</dt><dd id="device-display">—</dd></div>
+<div><dt>Model estimate</dt><dd id="device-model">—</dd></div>
+<div><dt>USB identity</dt><dd id="device-hardware">Not verified</dd></div>
 </dl>
-<button class="secondary-button" id="refresh-device" type="button">Refresh detection</button>
+<button class="secondary-button" id="refresh-device" type="button">Refresh browser report</button>
+<p class="small-note">Browser information is read locally. User-agent and screen values are not hardware attestation.</p>
 </article>
 <article class="device-card">
-<div class="card-heading"><div><p class="kicker">BROWSER APIS</p><h2>Connection capabilities</h2></div><span class="state state-neutral">Local check</span></div>
-<ul class="capability-list" id="capability-list"><li>Checking browser capabilities…</li></ul>
-<p class="small-note">Feature detection only. This page does not request USB, Bluetooth, or other device permissions.</p>
+<div class="card-heading"><div><p class="kicker">BROWSER SUPPORT</p><h2>Available interfaces</h2></div><span class="state state-neutral">Feature check</span></div>
+<ul class="capability-list" id="capability-list"><li>Checking browser features…</li></ul>
+<p class="small-note">WebUSB availability alone does not prove iPhone 4S DFU or recovery compatibility. No device permissions are requested here.</p>
 </article>
-<article class="device-card firmware-card">
-<div class="card-heading"><div><p class="kicker">FIRMWARE CHANNEL</p><h2>iPhone 4S installation</h2></div><span class="state state-warning" id="firmware-state">Not available</span></div>
-<div class="target-line"><span class="target-chip">iPhone4,1</span><span class="target-chip">N94AP</span><span class="target-chip">A5 · ARMv7</span></div>
-<dl class="device-facts">
-<div><dt>Stock reference</dt><dd id="stock-reference">iOS 9.3.6 · 13G37</dd></div>
-<div><dt>Firmware source</dt><dd><a href="https://github.com/Gabe284/iphone4skernel">iphone4skernel repository</a></dd></div>
+</section>
+<section class="device-card firmware-card">
+<div class="card-heading"><div><p class="kicker">FIRMWARE TARGET</p><h2>iPhone 4S · iPhone4,1</h2></div><span class="state state-warning" id="firmware-state">Development</span></div>
+<div class="target-line"><span class="target-chip">N94AP</span><span class="target-chip">S5L8940X</span><span class="target-chip">ARMv7</span></div>
+<dl class="device-facts firmware-facts">
+<div><dt>Stock baseline</dt><dd id="stock-reference">iOS 9.3.6 · 13G37</dd></div>
 <div><dt>Custom kernel</dt><dd id="custom-kernel-status">Not built</dd></div>
 <div><dt>Custom IPSW</dt><dd id="custom-ipsw-status">Not assembled or validated</dd></div>
-<div><dt>Install eligibility</dt><dd id="install-eligibility">Blocked — no validated release</dd></div>
+<div><dt>Installation</dt><dd id="install-eligibility">Blocked — no validated release</dd></div>
 </dl>
-<button class="install-button" id="install-firmware" type="button" disabled>Installation unavailable</button>
-<p class="small-note" id="firmware-explanation">iPear will enable installation only after a matching, hash-verified custom IPSW has passed the required validation gates.</p>
-<p class="small-note">The stock 13G37 IPSW is a reference input, not the custom iPear firmware.</p>
-</article>
+<p class="small-note" id="firmware-explanation">The stock firmware is a development reference, not an iPear custom firmware release.</p>
+<div class="device-actions"><a class="primary-link" href="install/">Open firmware installer →</a><a class="secondary-link" href="https://github.com/Gabe284/iphone4skernel">View kernel project ↗</a></div>
 </section>
-<section class="device-card next-steps">
-<p class="kicker">NEXT REQUIREMENT</p>
-<h2>Verify the connected hardware</h2>
-<p>A browser user-agent can identify an iPhone family and iOS version, but it cannot securely establish the USB-connected product type. Exact identification must come from the desktop host bridge using device identity data.</p>
-<ol>
-<li>Connect the iPhone 4S to the desktop with USB.</li>
-<li>Run the iPear Host Bridge on the desktop.</li>
-<li>Verify the device reports ProductType=iPhone4,1 and board N94AP.</li>
-<li>Only then select a firmware release whose manifest matches the device.</li>
-</ol>
-<p class="reference-links">Learning references: <a href="https://www.w3schools.com/jsref/prop_nav_useragent.asp">W3Schools navigator.userAgent</a> · <a href="https://www.w3schools.com/Js/js_ajax_http.asp">W3Schools XMLHttpRequest</a> · <a href="INTEROP-STATUS.md">iPear communication architecture</a></p>
+<section class="device-card bridge-card">
+<p class="kicker">HARDWARE CONNECTION</p><h2>USB verification is not implemented yet</h2>
+<p>The next integration milestone is a read-only host bridge that reports the connected device's ProductType, board configuration and firmware build. Until that exists, this page cannot confirm a physically connected iPhone.</p>
+<ol><li>Connect the iPhone 4S to a desktop computer using a data-capable cable.</li><li>Run the future iPear Host Bridge on that computer.</li><li>Verify <code>ProductType=iPhone4,1</code> and <code>BoardConfig=n94ap</code>.</li><li>Only offer a firmware release matching the verified hardware.</li></ol>
+<p class="reference-links"><a href="INTEROP-STATUS.md">Communication architecture and progress ↗</a></p>
 </section>
-<footer class="footer"><span>iPearWeb</span><span>Independent project · Not affiliated with Apple</span></footer>
-</main>
-<script src="device.js"></script>
-</body>
-</html>
+<footer class="footer device-footer"><span>iPearWeb · Device compatibility</span><span><a href="./">Overview</a> · <a href="install/">Installer</a></span></footer>
+</main><script src="device.js"></script></body></html>
