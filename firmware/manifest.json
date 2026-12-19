@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "channel": "stable",
+  "source_repository": {
+    "name": "Gabe284/iphone4skernel",
+    "visibility_at_audit": "private",
+    "url": "https://github.com/Gabe284/iphone4skernel",
+    "source_role": "engineering source and build pipeline; not itself an installable firmware image"
+  },
+  "target": {
+    "product_type": "iPhone4,1",
+    "board_config": "n94ap",
+    "device_name": "iPhone 4S",
+    "soc": "S5L8940X",
+    "architecture": "armv7"
+  },
+  "stock_reference": {
+    "ios_version": "9.3.6",
+    "build": "13G37",
+    "role": "reference input only; not the iPear custom firmware"
+  },
+  "custom_kernel": {
+    "status": "not_built",
+    "status_label": "Not built",
+    "artifact": null,
+    "sha256": null
+  },
+  "custom_ipsw": {
+    "status": "not_assembled",
+    "status_label": "Not assembled or validated",
+    "asset_url": null,
+    "sha256": null,
+    "product_type": null,
+    "build": null,
+    "validation": {
+      "packaged": false,
+      "structurally_validated": false,
+      "restore_path_validated": false,
+      "boot_validated": false
+    }
+  },
+  "installation": {
+    "enabled": false,
+    "status": "blocked_no_validated_release",
+    "status_label": "Blocked — no validated release",
+    "message": "The iphone4skernel repository currently contains research, stock-firmware references and build tooling, but no completed replacement kernel or validated custom IPSW. Installation remains disabled until a matching release includes provenance, SHA-256, structural validation, restore-path validation and device boot validation. The browser must also receive an exact ProductType and board identity from a trusted host bridge."
+  },
+  "release_contract": {
+    "required_fields": [
+      "product_type",
+      "board_config",
+      "ios_version",
+      "build",
+      "ipsw_asset_url",
+      "ipsw_sha256",
+      "kernel_sha256",
+      "source_commit",
+      "packaged",
+      "structurally_validated",
+      "restore_path_validated",
+      "boot_validated"
+    ],
+    "never_publish_stock_or_extracted_apple_firmware_as_a_custom_release": true,
+    "never_enable_installation_from_user_agent_detection_alone": true
+  }
+}
