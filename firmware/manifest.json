@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "channel": "stable",
+  "channel": "development",
   "source_repository": {
     "name": "Gabe284/iphone4skernel",
     "visibility_at_audit": "private",
