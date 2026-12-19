@@ -1,42 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
-  <title id="title">iPear mark</title>
-  <desc id="desc">A minimalist dark green pear with a curved stem, a leaf angled to the upper left, and a small two-scallop bite on the upper right.</desc>
-  <defs>
-    <mask id="pear-bite">
-      <rect width="256" height="256" fill="#fff"/>
-      <path d="M174 107
-               C187 105 195 114 192 125
-               C190 132 184 136 178 139
-               C190 143 194 154 188 163
-               C182 172 170 171 162 164
-               C154 157 154 145 161 137
-               C154 128 158 114 167 109
-               C169 108 171 107 174 107Z" fill="#000"/>
-    </mask>
-  </defs>
+  <title id="title">Pear symbol</title>
+  <desc id="desc">A minimalist dark green pear with a narrow neck, rounded lower body, curved stem, and a leaf leaning to the upper left.</desc>
   <g fill="#0B5B2B">
-    <!-- Leaf intentionally leans left, unlike the Apple logo leaf placement. -->
-    <path d="M132 48
-             C111 24 85 23 65 34
-             C80 53 105 62 131 55
-             C123 47 111 41 99 38
-             C114 38 125 43 132 48Z"/>
-    <!-- Curved stem. -->
-    <path d="M127 81
-             C126 65 131 53 141 43
-             C144 40 149 44 146 48
-             C139 58 137 68 141 81Z"/>
-    <!-- Pear body: a narrow neck and distinctly wider lower half. -->
-    <path d="M128 76
-             C103 76 88 92 82 119
-             C76 148 79 166 61 194
-             C43 222 33 248 36 279
-             C40 323 77 352 128 355
-             C179 352 216 323 220 279
-             C223 248 213 222 195 194
-             C177 166 180 148 174 119
-             C168 92 153 76 128 76Z"
-          transform="translate(0 -16) scale(1 1.04) translate(0 0)"
-          mask="url(#pear-bite)"/>
+    <path d="M132 54
+             C109 28 83 26 65 38
+             C80 57 105 64 130 57
+             C121 48 108 42 95 39
+             C110 39 123 45 132 54Z"/>
+    <path d="M127 78
+             C125 66 129 56 138 47
+             C142 43 147 47 144 51
+             C137 59 135 68 138 78Z"/>
+    <path d="M128 72
+             C109 72 95 85 91 104
+             C86 126 89 142 74 163
+             C59 184 52 201 56 218
+             C61 238 90 249 128 250
+             C166 249 195 238 200 218
+             C204 201 197 184 182 163
+             C167 142 170 126 165 104
+             C161 85 147 72 128 72Z"/>
   </g>
 </svg>
