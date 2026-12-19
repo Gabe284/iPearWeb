@@ -7,7 +7,7 @@
 
 ## Executive result
 
-**Integration status: not implemented yet.** The website is deployed and has an interactive visual identity, but the repository currently contains no browser-to-device transport, local companion bridge, device discovery, pairing, command API, or device-side service.
+**Integration status: early browser-only layer implemented; hardware transport not implemented.** The website now identifies the browser-reported device family, parses an exposed iOS version, reports screen dimensions and feature support, and reads the firmware status manifest over same-origin XMLHttpRequest. It still has no USB device discovery, exact ProductType/board verification, local companion bridge, pairing, device command API, or device-side service.
 
 This is a source audit, not a hardware test. No connected iPhone was used to validate a communication path.
 
@@ -17,11 +17,12 @@ This is a source audit, not a hardware test. No connected iPhone was used to val
 - HTML, CSS, inline SVG, and a small JavaScript file for the pear animation.
 - Device artwork and legacy touch icon assets.
 - No backend or server-side runtime in GitHub Pages.
-- No JavaScript references to navigator.usb, navigator.bluetooth, navigator.serial, WebSocket, or XMLHttpRequest.
+- device.js uses XMLHttpRequest only to read the same-origin firmware/manifest.json status file; it does not communicate with the iPhone.
+- No JavaScript references to navigator.usb, navigator.bluetooth, navigator.serial, or WebSocket.
 - No usbmuxd, libimobiledevice, libirecovery, USB helper, jailbreak daemon, pairing store, or device API code.
 - No device-interaction tests in GitHub Actions.
 
-The currently deployed site is therefore a frontend shell only. The deployment proves that static files can be published; it does not prove device connectivity.
+The site now includes a local browser-identification page and firmware availability display. The deployment proves that those static files can be published; it does not prove that a connected iPhone has been discovered or identified.
 
 ## Browser capability constraints
 
@@ -46,6 +47,9 @@ The target phone is iPhone 4S on iOS 9.3.6, so its Safari/WebKit engine must be 
 - Web Serial browser support: https://caniuse.com/web-serial
 - Web NFC browser support: https://caniuse.com/webnfc
 - WebSocket browser support: https://caniuse.com/websockets
+- W3Schools navigator.userAgent: https://www.w3schools.com/jsref/prop_nav_useragent.asp
+- W3Schools XMLHttpRequest: https://www.w3schools.com/Js/js_ajax_http.asp
+- W3Schools Web API overview: https://www.w3schools.com/html/html5_api_whatis.asp
 - Fetch browser support: https://caniuse.com/fetch
 - Apple WebKit XMLHttpRequest reference: https://developer.apple.com/library/archive/documentation/AppleApplications/Conceptual/SafariJSProgTopics/XHR.html
 - Apple custom URL schemes: https://developer.apple.com/documentation/xcode/defining-a-custom-url-scheme-for-your-app
@@ -142,13 +146,14 @@ Potential later operations (backup, package metadata, logs, recovery, restore) m
 |---|---|---|
 | Static website | Done | GitHub Pages build and deployment succeeded. |
 | Legacy browser baseline | Researched | Use XHR/WebSocket; avoid WebUSB, Web Bluetooth, Web Serial, Web NFC, and Fetch. |
-| Browser feature detection | Not started | Add a device-compatibility panel that reports available APIs without requesting permissions. |
+| Browser feature detection | Implemented | device.html/device.js show user-agent, iOS-version, display and API capability hints locally. This is not hardware attestation. |
 | Host bridge | Not started | Create a separate host-side service for Fedora/Linux and macOS. |
 | Normal-mode USB discovery | Not started | Integrate usbmuxd/libimobiledevice, then validate with the actual iPhone 4S. |
 | Recovery/DFU transport | Not started | Separate libirecovery/idevicerestore adapter and explicit safety gates. |
 | On-device jailbreak daemon | Not started | Define a loopback-only service and privilege boundary. |
 | Pairing/authentication | Not started | Design short-lived sessions and explicit trust confirmation. |
-| XHR/WebSocket protocol | Not started | Implement typed RPC and event messages, including reconnect/backoff. |
+| XHR firmware status read | Implemented | device.js loads firmware/manifest.json from the same origin. No device RPC yet. |
+| WebSocket device event protocol | Not started | Add only after the authenticated host bridge exists. |
 | Hardware integration tests | Not started | Test normal, paired, unpaired, recovery, and DFU states on the target phone. |
 
 ## Recommended milestone order
@@ -162,4 +167,4 @@ Potential later operations (backup, package metadata, logs, recovery, restore) m
 
 ## Bottom line
 
-Browser/device intercommunication is **0% implemented in the current repository**. The static site and deployment are working, and the viable legacy-browser transport is now documented. The most practical first milestone is a read-only desktop host bridge using usbmuxd/libimobiledevice, surfaced to the website using XHR/WebSocket. Direct WebUSB/Web Bluetooth/Web Serial integration in iPhone 4S Safari is not a viable route.
+Browser-side device hints and firmware status display are implemented, but **actual browser-to-device intercommunication remains unimplemented**. The page cannot prove ProductType=iPhone4,1, see a USB-connected handset, pair with it, or install firmware. The next practical milestone remains a read-only desktop host bridge using usbmuxd/libimobiledevice, surfaced to the website using authenticated XHR/WebSocket. Direct WebUSB/Web Bluetooth/Web Serial integration in iPhone 4S Safari is not a viable route.
