@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">iPear backlit emblem</title>
+  <desc id="desc">The original iPear pear symbol shown as a dark silhouette with a soft mint-white backlit halo on a near-black background.</desc>
+  <defs>
+    <filter id="halo" x="-70%" y="-70%" width="240%" height="240%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <filter id="soft-halo" x="-70%" y="-70%" width="240%" height="240%">
+      <feGaussianBlur stdDeviation="30"/>
+    </filter>
+    <g id="symbol" fill="currentColor">
+      <path d="M265 104 C237 66 193 50 155 62 C172 98 211 126 257 120 C234 101 209 88 185 82 C217 82 247 92 265 104Z"/>
+      <path d="M254 153 C250 126 262 101 287 81 C295 74 305 83 299 91 C278 111 273 132 279 153Z"/>
+      <path d="M256 149
+        C210 149 184 175 176 218
+        C168 266 148 300 118 344
+        C86 392 78 436 96 474
+        C118 516 178 542 256 546
+        C334 542 394 516 416 474
+        C434 436 426 392 394 344
+        C376 318 362 292 352 266
+        L320 250
+        L360 224
+        C352 180 316 151 274 149
+        C268 149 262 149 256 149Z"/>
+    </g>
+  </defs>
+  <rect width="512" height="512" rx="72" fill="#020705"/>
+  <g transform="translate(0 -35) scale(.94)">
+    <use href="#symbol" color="#6FFFC0" opacity=".85" filter="url(#soft-halo)"/>
+    <use href="#symbol" color="#A9FFD9" opacity=".95" filter="url(#halo)"/>
+    <use href="#symbol" fill="#010805"/>
+  </g>
+</svg>
