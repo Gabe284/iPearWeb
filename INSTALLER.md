@@ -51,3 +51,19 @@ The public site reads ../firmware/manifest.json. It may expose non-secret releas
 - Do not download/install the stock reference IPSW as though it were an iPear build.
 - No destructive operation until release, device identity and transport are verified.
 - No automated restore in GitHub Actions.
+
+
+## Frontend and browser references
+
+W3Schools is used as a practical learning/reference source for the browser-side code:
+- Navigator userAgent: https://www.w3schools.com/jsref/prop_nav_useragent.asp
+- XMLHttpRequest / AJAX: https://www.w3schools.com/js/js_ajax_http.asp
+
+The user-agent string is only a hint: it can change and cannot attest the exact hardware model. The installer therefore treats browser identification separately from USB hardware identity.
+
+For USB API behavior and security constraints, use the WebUSB specification and MDN compatibility documentation:
+- MDN WebUSB API: https://developer.mozilla.org/en-US/docs/Web/API/WebUSB_API
+- MDN USB interface: https://developer.mozilla.org/en-US/docs/Web/API/USB
+
+The GrapheneOS web installer is a useful UX reference for preparation, device connection, release retrieval, flashing, and post-install validation. Its fastboot/WebUSB transport is specific to supported Pixel devices and is not directly reusable for the iPhone 4S:
+- https://grapheneos.org/install/web
