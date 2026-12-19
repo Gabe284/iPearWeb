@@ -1,27 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 288" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
   <title id="title">iPear symbol</title>
-  <desc id="desc">An original dark green fruit emblem with a pear-shaped body, curved stem, left-leaning leaf and angular shoulder notch.</desc>
+  <desc id="desc">Original pear emblem with an upper-right leaf, curved stem, wide lower body, and a single smooth bite-shaped notch on the upper-right edge.</desc>
   <g fill="#0B5B2B">
-    <path d="M133 54
-      C119 35 97 27 78 33
-      C86 51 105 64 128 61
-      C117 52 104 45 92 42
-      C108 42 123 47 133 54Z"/>
-    <path d="M127 80
-      C125 66 131 54 143 44
-      C147 41 151 45 148 49
-      C139 59 137 69 140 80Z"/>
-    <path d="M128 78
-      C105 78 92 91 88 112
-      C84 136 74 153 59 175
-      C43 199 39 221 48 240
-      C59 261 89 274 128 276
-      C167 274 197 261 208 240
-      C217 221 213 199 197 175
-      C188 162 181 149 176 137
-      L160 129
-      L180 116
-      C176 94 158 79 137 78
-      C134 78 131 78 128 78Z"/>
+    <!-- Leaf sits above and to the right of the stem, with a custom narrow profile. -->
+    <path d="M151 39
+      C158 17 178 11 194 19
+      C190 37 173 49 153 45
+      C164 36 178 27 188 23
+      C174 25 160 31 151 39Z"/>
+    <!-- Short curved stem joins the pear crown to the leaf. -->
+    <path d="M126 79
+      C125 65 132 52 145 42
+      C149 39 153 44 149 48
+      C140 56 136 67 139 80Z"/>
+    <!-- Pear body has a tapered neck and fuller lower half. The bite is part of this custom outline. -->
+    <path d="M128 73
+      C104 73 89 88 84 111
+      C80 133 74 152 59 174
+      C43 197 42 219 56 235
+      C70 251 97 256 128 256
+      C159 256 186 251 200 235
+      C214 219 213 198 197 174
+      C188 161 181 146 178 132
+      C166 129 158 119 158 107
+      C158 95 165 85 177 81
+      C164 75 147 73 128 73Z"/>
   </g>
 </svg>
