@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#030a06"><meta name="description" content="Install iPear firmware on iPhone 4S using your desktop browser.">
+<title>Install iPear Firmware</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg"><link rel="stylesheet" href="../styles.css"><link rel="stylesheet" href="installer.css">
+</head><body class="installer-page"><main class="page installer-shell">
+<header class="topbar install-topbar"><div class="nav-side nav-left">IPHONE 4S FIRMWARE</div>
+<a class="nav-brand" href="../"><span>iPear</span></a><div class="nav-side nav-right"><a href="../device.html">Device check</a> &nbsp; <a href="https://github.com/Gabe284/iphone4skernel">Firmware source ↗</a></div></header>
+<section class="install-heading"><p class="kicker">BROWSER-BASED INSTALLER</p><h1>Install iPear <span>firmware.</span></h1>
+<p class="install-lead">A guided installation experience for the iPhone 4S. Prepare your computer, verify your device, and install only a firmware release built and validated for your exact hardware.</p></section>
+<section class="release-panel"><div class="release-main"><div class="release-eyebrow"><span class="release-dot"></span><span id="release-channel">STABLE CHANNEL</span><span class="release-state" id="release-state">IN DEVELOPMENT</span></div>
+<h2 id="release-title">iPear for iPhone 4S</h2><p class="release-copy" id="release-summary">The custom firmware is being developed. No installable IPSW has been published yet.</p>
+<div class="release-target"><span>iPhone4,1</span><span>N94AP</span><span>Apple A5</span><span>ARMv7</span></div></div>
+<div class="release-art" aria-hidden="true"><img src="../assets/ipear-backlit.svg" alt=""></div></section>
+<section class="installer-layout"><div class="workflow-column">
+<div class="section-title"><div><p class="kicker">INSTALLATION</p><h2>Installation steps</h2></div><span class="step-counter" id="step-counter">0 / 4 ready</span></div>
+<ol class="steps">
+<li class="step-card"><span class="step-number">01</span><div class="step-body"><div class="step-title-row"><h3>Prepare your computer</h3><span class="step-status" id="browser-step-status">Checking</span></div>
+<p>Use a desktop or laptop with an up-to-date browser and a direct USB connection. This installer is not intended to run on the iPhone being installed.</p><div class="step-detail" id="browser-detail">Checking browser and secure-context support…</div></div></li>
+<li class="step-card"><span class="step-number">02</span><div class="step-body"><div class="step-title-row"><h3>Connect your iPhone 4S</h3><span class="step-status status-pending" id="device-step-status">Not connected</span></div>
+<p>Connect the iPhone directly to the computer with a known-good data-capable Lightning cable.</p><div class="step-detail" id="device-detail">The iPhone 4S USB transport has not yet been validated for direct browser access. Device connection is not enabled.</div>
+<button class="secondary-button" id="connect-device" type="button" disabled>USB connection unavailable</button></div></li>
+<li class="step-card"><span class="step-number">03</span><div class="step-body"><div class="step-title-row"><h3>Verify firmware and device</h3><span class="step-status status-pending" id="firmware-step-status">Release unavailable</span></div>
+<p>iPear must confirm the product type, board configuration, release build, and firmware checksum before installation.</p><div class="step-detail" id="firmware-detail">No validated iPhone4,1 custom IPSW is currently available.</div></div></li>
+<li class="step-card"><span class="step-number">04</span><div class="step-body"><div class="step-title-row"><h3>Install iPear firmware</h3><span class="step-status status-locked" id="install-step-status">Locked</span></div>
+<p>When the release and device transport are validated, this step will guide the restore process and show live progress.</p>
+<button class="install-action" id="install-button" type="button" disabled>Installation not available yet</button>
+<p class="button-note" id="install-reason">Installation is locked until a validated custom IPSW and a verified iPhone 4S connection are available.</p></div></li></ol>
+<div class="workflow-actions"><button class="secondary-button" id="recheck-button" type="button">Recheck browser</button><a class="subtle-link" href="../INSTALLER.md">Technical installation requirements ↗</a></div>
+</div>
+<aside class="sidebar">
+<section class="info-card"><p class="kicker">TARGET DEVICE</p><div class="target-device"><div class="device-symbol">4S</div><div><strong>iPhone 4S</strong><span>iPhone4,1 · N94AP</span></div></div>
+<dl class="spec-list"><div><dt>Processor</dt><dd>S5L8940X · A5</dd></div><div><dt>Architecture</dt><dd>32-bit ARMv7</dd></div><div><dt>Stock baseline</dt><dd>iOS 9.3.6 · 13G37</dd></div><div><dt>Connected device</dt><dd id="identity-value">Not verified</dd></div></dl><a class="subtle-link" href="../device.html">Open device compatibility check ↗</a></section>
+<section class="info-card"><p class="kicker">FIRMWARE RELEASE</p><div class="firmware-version" id="firmware-version">—</div><div class="firmware-meta" id="firmware-meta">No custom release published</div>
+<div class="release-checks"><div><span>Custom kernel built</span><b id="check-kernel">Pending</b></div><div><span>IPSW packaged</span><b id="check-package">Pending</b></div><div><span>Structure verified</span><b id="check-structure">Pending</b></div><div><span>Restore path tested</span><b id="check-restore">Pending</b></div><div><span>Device boot tested</span><b id="check-boot">Pending</b></div></div><a class="subtle-link" href="https://github.com/Gabe284/iphone4skernel">View firmware engineering repository ↗</a></section>
+<section class="warning-card"><div class="warning-icon">!</div><div><strong>Protect your data</strong><p>Firmware installation can erase the iPhone. Make a verified backup before any future installation. Never disconnect the cable during a restore.</p></div></section>
+</aside></section>
+<section class="requirements"><div><p class="kicker">BEFORE YOU BEGIN</p><h2>What you will need</h2></div><div class="requirement-list">
+<div><span class="requirement-icon">⌘</span><strong>Computer</strong><p>A desktop or laptop. The iPhone cannot host its own USB installation session.</p></div>
+<div><span class="requirement-icon">↔</span><strong>USB data cable</strong><p>A reliable Lightning cable connected directly to a USB port.</p></div>
+<div><span class="requirement-icon">✓</span><strong>Verified firmware</strong><p>A release with exact iPhone4,1 target, published SHA-256 and completed validation.</p></div>
+</div></section>
+<footer class="footer install-footer"><span>iPearWeb · Firmware installer</span><span><a href="../">Home</a> · <a href="../INTEROP-STATUS.md">Browser/device architecture</a> · Independent project</span></footer>
+<p class="live-status" id="live-status" role="status" aria-live="polite">Installer status loaded. No device has been connected.</p>
+</main><script src="installer.js"></script></body></html>
