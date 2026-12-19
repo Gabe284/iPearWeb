@@ -4,7 +4,7 @@ The visual identity uses a near-black forest-green pear, glossy dimensional high
 
 ## Raster assets in the downloadable package
 
-The companion asset ZIP contains optimized raster files for direct device use:
+The separately supplied companion asset ZIP contains optimized raster files for direct device use. These raster wallpapers and boot artwork are not yet committed as binary files in this repository:
 
 - `wallpapers/iphone4s-lock-screen-640x960.png` — iPhone 4S lock-screen wallpaper.
 - `wallpapers/iphone4s-home-screen-640x960.png` — darker home-screen background for icon-label readability.
