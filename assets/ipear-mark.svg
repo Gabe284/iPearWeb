@@ -1,24 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
-  <title id="title">Pear symbol</title>
-  <desc id="desc">A minimalist dark green pear with a narrow neck, rounded lower body, curved stem, and a leaf leaning to the upper left.</desc>
+  <title id="title">iPear symbol</title>
+  <desc id="desc">An original dark green fruit emblem with a pear-shaped body, curved stem, left-leaning leaf and angular shoulder notch.</desc>
   <g fill="#0B5B2B">
-    <path d="M132 54
-             C109 28 83 26 65 38
-             C80 57 105 64 130 57
-             C121 48 108 42 95 39
-             C110 39 123 45 132 54Z"/>
-    <path d="M127 78
-             C125 66 129 56 138 47
-             C142 43 147 47 144 51
-             C137 59 135 68 138 78Z"/>
-    <path d="M128 72
-             C109 72 95 85 91 104
-             C86 126 89 142 74 163
-             C59 184 52 201 56 218
-             C61 238 90 249 128 250
-             C166 249 195 238 200 218
-             C204 201 197 184 182 163
-             C167 142 170 126 165 104
-             C161 85 147 72 128 72Z"/>
+    <path d="M133 54
+      C119 35 97 27 78 33
+      C86 51 105 64 128 61
+      C117 52 104 45 92 42
+      C108 42 123 47 133 54Z"/>
+    <path d="M127 80
+      C125 66 131 54 143 44
+      C147 41 151 45 148 49
+      C139 59 137 69 140 80Z"/>
+    <path d="M128 78
+      C105 78 92 91 88 112
+      C84 136 74 153 59 175
+      C43 199 39 221 48 240
+      C59 261 89 274 128 276
+      C167 274 197 261 208 240
+      C217 221 213 199 197 175
+      C188 162 181 149 176 137
+      L160 129
+      L180 116
+      C176 94 158 79 137 78
+      C134 78 131 78 128 78Z"/>
   </g>
 </svg>
