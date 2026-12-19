@@ -16,7 +16,7 @@ The iPear identity uses a glossy, near-black forest-green pear, dimensional high
 - [Device asset guide](ASSET-GUIDE.md)
 - [Branding and preliminary rights review](BRANDING.md)
 
-The repository contains a multi-resolution `favicon.ico` and an actual 114×114 PNG touch icon for iPhone 4S-era Home Screen installation. The companion downloadable asset package contains full-resolution 640×960 PNG wallpapers and boot artwork.
+The repository contains a multi-resolution `favicon.ico` and an actual 114×114 PNG touch icon for iPhone 4S-era Home Screen installation. The separately supplied downloadable asset package contains full-resolution 640×960 PNG wallpapers and boot artwork; those raster wallpaper/boot files are not yet stored in this Git repository.
 
 ## Compatibility
 
