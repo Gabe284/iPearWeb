@@ -18,9 +18,13 @@ The iPear identity uses a glossy, near-black forest-green pear, dimensional high
 
 The repository contains a multi-resolution `favicon.ico` and an actual 114×114 PNG touch icon for iPhone 4S-era Home Screen installation. The separately supplied downloadable asset package contains full-resolution 640×960 PNG wallpapers and boot artwork; those raster wallpaper/boot files are not yet stored in this Git repository.
 
+## Device identification and firmware status
+
+Open [Device setup](device.html) to see locally detected browser/device hints and browser API support. Firmware availability is read from [firmware/manifest.json](firmware/manifest.json). The installer is deliberately disabled until the separate [iphone4skernel](https://github.com/Gabe284/iphone4skernel) project produces a matching, validated custom IPSW. See [DEVICE-INSTALLER.md](DEVICE-INSTALLER.md) for device identity and release requirements.
+
 ## Browser/device integration
 
-See [INTEROP-STATUS.md](INTEROP-STATUS.md) for the current browser/device communication audit, legacy Safari capability matrix, proposed host bridge/device daemon architecture, security requirements, and milestone checklist.
+See [INTEROP-STATUS.md](INTEROP-STATUS.md) for the browser/device communication audit, legacy Safari capabilities, proposed host bridge/device daemon architecture, security requirements, and milestone checklist.
 
 ## Compatibility
 
