@@ -25,9 +25,9 @@ jobs:
       - name: Assemble static website
         run: |
           mkdir -p dist
-          cp index.html styles.css script.js favicon.svg favicon.ico dist/
-          cp -R assets icons wallpapers boot dist/
-          cp ASSET-GUIDE.md BRANDING.md dist/
+          cp index.html device.html styles.css device.css script.js device.js favicon.svg favicon.ico dist/
+          cp -R assets icons wallpapers boot firmware dist/
+          cp ASSET-GUIDE.md BRANDING.md DEVICE-INSTALLER.md INTEROP-STATUS.md dist/
           touch dist/.nojekyll
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v4
