@@ -4,167 +4,65 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#030a06">
-  <meta name="description" content="iPear firmware for iPhone 4S. Check releases and install from your desktop browser.">
-  <meta name="apple-mobile-web-app-title" content="iPear">
+  <meta name="description" content="iPear firmware development and installation status for iPhone 4S.">
   <title>iPear Firmware — iPhone 4S</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="shortcut icon" href="favicon.ico">
   <link rel="apple-touch-icon" sizes="114x114" href="icons/apple-touch-icon-114.png">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="dashboard.css">
 </head>
-<body>
-  <main class="page">
-    <header class="topbar">
-      <div class="nav-side nav-left">IPHONE 4S FIRMWARE</div>
-      <a class="nav-brand" href="./" aria-label="iPear home">
-        <svg class="pear-logo nav-pear" viewBox="0 0 320 360" aria-hidden="true">
-          <defs>
-            <linearGradient id="nav-pear-fill" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0" stop-color="#173923"/><stop offset=".48" stop-color="#07180d"/><stop offset="1" stop-color="#010503"/>
-            </linearGradient>
-            <linearGradient id="nav-leaf-fill" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0" stop-color="#285c38"/><stop offset=".55" stop-color="#07190d"/><stop offset="1" stop-color="#010704"/>
-            </linearGradient>
-            <mask id="nav-pear-mask"><rect width="320" height="360" fill="#fff"/><path class="bite-cut" d="M238 135 C254 134 264 146 260 160 C258 169 250 176 240 180 C255 185 260 200 252 212 C243 224 228 222 218 212 C208 201 210 183 221 176 C211 164 216 147 228 139 C231 137 234 136 238 135Z" fill="#000" opacity="0"/></mask>
-          </defs>
-          <path class="pear-body" mask="url(#nav-pear-mask)" fill="url(#nav-pear-fill)" d="M160 93 C124 93 102 117 94 153 C86 187 78 207 55 239 C32 271 31 301 51 322 C71 344 112 353 160 353 C208 353 249 344 269 322 C289 301 288 271 265 239 C242 207 234 187 226 153 C218 117 196 93 160 93Z"/>
-          <path class="pear-highlight" d="M119 142 C111 171 104 203 83 236 C65 264 57 286 67 307 C74 323 87 332 105 337 C82 320 80 296 96 270 C122 228 128 191 136 151 C139 135 144 122 153 112 C137 117 125 128 119 142Z"/>
-          <path class="pear-rim" d="M111 123 C126 104 145 99 163 101 C195 103 212 123 219 151" />
-          <path class="stem" d="M157 99 C154 78 161 58 178 42 C183 37 190 43 185 49 C172 63 169 80 174 100Z"/>
-          <path class="leaf leaf-left" d="M153 54 C132 27 103 25 82 39 C97 63 126 75 153 64 C141 53 126 45 112 41 C129 41 145 47 153 54Z"/>
-          <path class="leaf leaf-right" d="M178 54 C196 27 225 24 246 40 C231 64 202 76 178 64 C190 53 205 45 219 41 C202 41 187 47 178 54Z"/>
-        </svg>
-        <span>iPear</span>
-      </a>
-      <div class="nav-side nav-right"><a href="install/">Install</a> &nbsp; <a href="device.html">Device check</a></div>
-    </header>
-
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="emblem-wrap">
-        <button class="emblem-button" id="pear-control" type="button"
-          aria-label="iPear emblem. Hover or focus to preview the alternate leaf and bite. Activate to keep the bitten version visible."
-          aria-pressed="false">
-          <svg class="pear-logo hero-pear" viewBox="0 0 320 360" role="img" aria-labelledby="pear-title pear-desc">
-            <title id="pear-title">iPear</title>
-            <desc id="pear-desc">A three-dimensional dark green pear with an eclipse halo. The stem stays fixed while the leaf moves and a bite appears on interaction.</desc>
-            <defs>
-              <radialGradient id="eclipse-core" cx="50%" cy="48%" r="53%">
-                <stop offset="0" stop-color="#baffdb" stop-opacity=".42"/>
-                <stop offset=".28" stop-color="#54f99e" stop-opacity=".20"/>
-                <stop offset=".68" stop-color="#0a4b27" stop-opacity=".09"/>
-                <stop offset="1" stop-color="#010503" stop-opacity="0"/>
-              </radialGradient>
-              <linearGradient id="eclipse-ray" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0" stop-color="#baffdb" stop-opacity=".0"/>
-                <stop offset=".42" stop-color="#91ffc0" stop-opacity=".32"/>
-                <stop offset="1" stop-color="#5affab" stop-opacity="0"/>
-              </linearGradient>
-              <linearGradient id="pear-3d" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0" stop-color="#173c24"/>
-                <stop offset=".22" stop-color="#0b2414"/>
-                <stop offset=".55" stop-color="#04120a"/>
-                <stop offset="1" stop-color="#010503"/>
-              </linearGradient>
-              <radialGradient id="pear-specular" cx="23%" cy="26%" r="75%">
-                <stop offset="0" stop-color="#8effba" stop-opacity=".32"/>
-                <stop offset=".28" stop-color="#3c9256" stop-opacity=".12"/>
-                <stop offset="1" stop-color="#001006" stop-opacity="0"/>
-              </radialGradient>
-              <linearGradient id="leaf-3d" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0" stop-color="#285c38"/>
-                <stop offset=".34" stop-color="#0d2816"/>
-                <stop offset="1" stop-color="#010704"/>
-              </linearGradient>
-              <linearGradient id="stem-3d" x1="0" y1="0" x2="1" y2="0">
-                <stop offset="0" stop-color="#020906"/>
-                <stop offset=".45" stop-color="#315b3b"/>
-                <stop offset="1" stop-color="#010503"/>
-              </linearGradient>
-              <linearGradient id="rim-light" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0" stop-color="#c6ffe0" stop-opacity=".0"/>
-                <stop offset=".42" stop-color="#baffd6" stop-opacity=".75"/>
-                <stop offset="1" stop-color="#5affad" stop-opacity=".04"/>
-              </linearGradient>
-              <filter id="soft-beam" x="-80%" y="-80%" width="260%" height="260%">
-                <feGaussianBlur stdDeviation="12"/>
-              </filter>
-              <filter id="tight-beam" x="-50%" y="-50%" width="200%" height="200%">
-                <feGaussianBlur stdDeviation="4"/>
-              </filter>
-              <mask id="pear-mask">
-                <rect width="320" height="360" fill="#fff"/>
-                <path class="bite-cut" d="M238 135 C254 134 264 146 260 160 C258 169 250 176 240 180 C255 185 260 200 252 212 C243 224 228 222 218 212 C208 201 210 183 221 176 C211 164 216 147 228 139 C231 137 234 136 238 135Z" fill="#000" opacity="0"/>
-              </mask>
-              <clipPath id="pear-clip"><path d="M160 93 C124 93 102 117 94 153 C86 187 78 207 55 239 C32 271 31 301 51 322 C71 344 112 353 160 353 C208 353 249 344 269 322 C289 301 288 271 265 239 C242 207 234 187 226 153 C218 117 196 93 160 93Z"/></clipPath>
-            </defs>
-
-            <g class="eclipse">
-              <ellipse cx="160" cy="194" rx="145" ry="145" fill="url(#eclipse-core)" filter="url(#soft-beam)"/>
-              <g class="light-rays" stroke="url(#eclipse-ray)" fill="none" filter="url(#soft-beam)">
-                <path d="M160 191 L18 22 M160 191 L58 0 M160 191 L126 0 M160 191 L207 0 M160 191 L286 14 M160 191 L319 85 M160 191 L319 181 M160 191 L303 338 M160 191 L221 359 M160 191 L101 359 M160 191 L10 300 M160 191 L0 174" stroke-width="8"/>
-              </g>
-              <g class="light-rays-sharp" stroke="url(#eclipse-ray)" fill="none">
-                <path d="M160 191 L26 35 M160 191 L300 39 M160 191 L318 260 M160 191 L38 320 M160 191 L104 3 M160 191 L241 355" stroke-width="2.2" opacity=".55"/>
-              </g>
-            </g>
-
-            <path class="pear-halo" d="M160 93 C124 93 102 117 94 153 C86 187 78 207 55 239 C32 271 31 301 51 322 C71 344 112 353 160 353 C208 353 249 344 269 322 C289 301 288 271 265 239 C242 207 234 187 226 153 C218 117 196 93 160 93Z" fill="none" stroke="#80ffb7" stroke-width="5" opacity=".34" filter="url(#tight-beam)"/>
-
-            <path class="pear-body" mask="url(#pear-mask)" fill="url(#pear-3d)" stroke="url(#rim-light)" stroke-width="1.5" d="M160 93 C124 93 102 117 94 153 C86 187 78 207 55 239 C32 271 31 301 51 322 C71 344 112 353 160 353 C208 353 249 344 269 322 C289 301 288 271 265 239 C242 207 234 187 226 153 C218 117 196 93 160 93Z"/>
-            <g clip-path="url(#pear-clip)">
-              <ellipse cx="111" cy="157" rx="106" ry="172" fill="url(#pear-specular)"/>
-              <path class="gloss-streak" d="M103 141 C91 181 81 209 58 244 C44 266 42 289 53 306" fill="none" stroke="#c2ffdc" stroke-width="5" stroke-linecap="round" opacity=".24" filter="url(#tight-beam)"/>
-              <path d="M192 113 C228 138 231 180 252 218 C268 249 281 284 266 310" fill="none" stroke="#000" stroke-width="21" opacity=".28"/>
-              <ellipse cx="165" cy="318" rx="108" ry="35" fill="#000" opacity=".18"/>
-            </g>
-
-            <path class="stem" fill="url(#stem-3d)" stroke="#7affb2" stroke-opacity=".23" stroke-width="1.2" d="M157 99 C154 78 161 58 178 42 C183 37 190 43 185 49 C172 63 169 80 174 100Z"/>
-            <path class="stem-glint" d="M163 91 C162 72 169 57 180 47" fill="none" stroke="#c0ffdc" stroke-width="2" stroke-linecap="round" opacity=".45"/>
-            <path class="leaf leaf-left" fill="url(#leaf-3d)" stroke="#81ffb5" stroke-opacity=".45" stroke-width="1.2" d="M153 54 C132 27 103 25 82 39 C97 63 126 75 153 64 C141 53 126 45 112 41 C129 41 145 47 153 54Z"/>
-            <path class="leaf leaf-right" fill="url(#leaf-3d)" stroke="#81ffb5" stroke-opacity=".45" stroke-width="1.2" d="M178 54 C196 27 225 24 246 40 C231 64 202 76 178 64 C190 53 205 45 219 41 C202 41 187 47 178 54Z"/>
-          </svg>
-        </button>
-        <span class="interaction-hint" id="interaction-hint">Hover, focus, or tap the emblem</span>
-      </div>
-      <div class="hero-copy">
-        <p class="kicker">IPHONE 4S FIRMWARE</p>
-        <h1 id="hero-title">Install iPear<br><span>on iPhone 4S.</span></h1>
-        <p class="intro">A browser-guided firmware experience for iPhone4,1. Check the release, verify your device and follow the installation requirements before connecting your phone.</p>
-        <a class="text-link" href="install/">Open browser installer <span aria-hidden="true">→</span></a><br><a class="text-link" href="device.html">Check device compatibility <span aria-hidden="true">↗</span></a>
-      </div>
-    </section>
-
-    <section class="device-assets" aria-labelledby="assets-title">
-      <div class="assets-heading">
-        <p class="kicker">MADE FOR THE CLASSICS</p>
-        <h2 id="assets-title">The iPear identity.</h2>
-        <p>Device artwork, eclipse lighting, and icons prepared for the original iPhone 4S screen.</p>
-      </div>
-      <div class="asset-links">
-        <a class="asset-card" href="wallpapers/iphone4s-lock-screen.svg">
-          <span class="asset-type">640 × 960 · SVG source</span>
-          <strong>Lock-screen wallpaper</strong>
-          <span>Bright eclipse rim and directional light beams.</span>
-        </a>
-        <a class="asset-card" href="wallpapers/iphone4s-home-screen.svg">
-          <span class="asset-type">640 × 960 · SVG source</span>
-          <strong>Home-screen background</strong>
-          <span>A darker treatment for readable app labels.</span>
-        </a>
-        <a class="asset-card" href="boot/ipear-boot-screen.svg">
-          <span class="asset-type">640 × 960 · SVG source</span>
-          <strong>Boot-screen artwork</strong>
-          <span>A centered emblem on a deep-black field.</span>
-        </a>
-      </div>
-      <p class="asset-note"><a href="ASSET-GUIDE.md">Asset guide and installation notes</a> · Raster PNG/JPEG exports are included in the companion asset package.</p>
-    </section>
-
-    <footer class="footer">
-      <span>iPearWeb</span>
-      <span>Independent project · Not affiliated with Apple or Rockstar Games</span>
-    </footer>
-  </main>
-  <script src="script.js"></script>
-</body>
-</html>
+<body class="dashboard-page">
+<main class="page dashboard-shell">
+<header class="topbar">
+  <div class="nav-side nav-left">IPHONE 4S · FIRMWARE</div>
+  <a class="nav-brand" href="./" aria-label="iPear home"><img class="nav-pear" src="assets/ipear-mark.svg" alt=""><span>iPear</span></a>
+  <nav class="nav-side nav-right" aria-label="Primary navigation"><a href="install/">Install</a><a href="device.html">Device</a><a href="https://github.com/Gabe284/iphone4skernel">Source</a></nav>
+</header>
+<section class="dashboard-hero" aria-labelledby="page-title">
+  <div class="hero-copy">
+    <p class="kicker">CUSTOM FIRMWARE PROJECT</p>
+    <h1 id="page-title">iPear <span>Firmware</span></h1>
+    <p class="hero-description">A custom iOS 9.3.6-based firmware project for iPhone 4S. Track development, check device compatibility and review installation readiness.</p>
+    <div class="hero-actions"><a class="primary-link" href="install/">Open firmware installer <span aria-hidden="true">→</span></a><a class="secondary-link" href="device.html">Check device compatibility</a></div>
+  </div>
+  <aside class="release-summary" aria-live="polite">
+    <div class="summary-top"><span class="kicker">CURRENT CHANNEL</span><span class="state state-development" id="channel-state">DEVELOPMENT</span></div>
+    <h2 id="release-name">iPear for iPhone 4S</h2>
+    <p id="release-status">No validated custom firmware release is published yet.</p>
+    <dl class="summary-facts">
+      <div><dt>Target</dt><dd>iPhone4,1 / N94AP</dd></div>
+      <div><dt>Base firmware</dt><dd id="base-firmware">iOS 9.3.6 · 13G37</dd></div>
+      <div><dt>Custom IPSW</dt><dd id="ipsw-status">Not assembled</dd></div>
+    </dl>
+  </aside>
+</section>
+<section class="status-section" aria-labelledby="status-heading">
+  <div class="section-heading"><div><p class="kicker">BUILD STATUS</p><h2 id="status-heading">Firmware readiness</h2></div><span class="updated-label" id="manifest-state">Checking release manifest…</span></div>
+  <div class="status-grid">
+    <article class="status-card"><span class="status-index">01</span><h3>Kernel</h3><p class="status-value" id="kernel-status">Not built</p><p class="status-description">A5 / S5L8940X-compatible kernel and boot integration.</p></article>
+    <article class="status-card"><span class="status-index">02</span><h3>Custom IPSW</h3><p class="status-value" id="package-status">Not assembled</p><p class="status-description">iPhone4,1-specific firmware packaging and component manifest.</p></article>
+    <article class="status-card"><span class="status-index">03</span><h3>Validation</h3><p class="status-value" id="validation-status">Pending</p><p class="status-description">Archive integrity, restore-path checks and physical boot testing.</p></article>
+    <article class="status-card"><span class="status-index">04</span><h3>Browser installer</h3><p class="status-value" id="installer-status">Preflight only</p><p class="status-description">Browser checks are available; USB transport and flashing are not implemented.</p></article>
+  </div>
+</section>
+<section class="development-section">
+  <div class="section-heading"><div><p class="kicker">PROJECT WORKSTREAMS</p><h2>Development areas</h2></div><a class="text-link" href="https://github.com/Gabe284/iphone4skernel">Open engineering repository ↗</a></div>
+  <div class="workstream-list">
+    <a class="workstream" href="https://github.com/Gabe284/iphone4skernel"><span class="workstream-number">01</span><span class="workstream-copy"><strong>Kernel and boot chain</strong><small>A5 kernel research, boot components and target compatibility.</small></span><span class="workstream-arrow">↗</span></a>
+    <a class="workstream" href="https://github.com/Gabe284/iphone4skernel"><span class="workstream-number">02</span><span class="workstream-copy"><strong>iOS filesystem and software</strong><small>System updates, security fixes, services and legacy app compatibility.</small></span><span class="workstream-arrow">↗</span></a>
+    <a class="workstream" href="INTEROP-STATUS.md"><span class="workstream-number">03</span><span class="workstream-copy"><strong>Device communication</strong><small>Browser capability, USB host bridge and device identification roadmap.</small></span><span class="workstream-arrow">↗</span></a>
+    <a class="workstream" href="INSTALLER.md"><span class="workstream-number">04</span><span class="workstream-copy"><strong>Installation and recovery</strong><small>Firmware release metadata, verification gates and restore workflow.</small></span><span class="workstream-arrow">↗</span></a>
+  </div>
+</section>
+<section class="target-section" aria-label="Supported target">
+  <div><p class="kicker">CURRENT TARGET</p><h2>iPhone 4S</h2><p>One hardware target, with device identity verified before installation.</p></div>
+  <dl class="target-specs">
+    <div><dt>Product type</dt><dd>iPhone4,1</dd></div><div><dt>Board</dt><dd>N94AP / n94ap</dd></div>
+    <div><dt>SoC</dt><dd>S5L8940X · Apple A5</dd></div><div><dt>Architecture</dt><dd>ARMv7 · 32-bit</dd></div>
+  </dl>
+</section>
+<footer class="footer dashboard-footer"><span>iPearWeb · Firmware development portal</span><span><a href="README.md">Project overview</a> · <a href="INSTALLER.md">Installer requirements</a></span></footer>
+</main>
+<script src="dashboard.js"></script>
+</body></html>
