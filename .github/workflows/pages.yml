@@ -29,6 +29,9 @@ jobs:
           python3 -m json.tool firmware/manifest.json >/dev/null
           test -f device.html
           test -f device.css
+          test -f install/index.html
+          test -f install/installer.css
+          test -f INSTALLER.md
       - name: Assemble static website
         run: |
           mkdir -p dist
