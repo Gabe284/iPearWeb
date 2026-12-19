@@ -1,14 +1,16 @@
 # Branding and preliminary rights review
 
 **Review date:** 2026-12-19  
-**Asset:** `assets/ipear-mark.svg`  
+**Assets:** `assets/ipear-mark.svg`, `assets/ipear-backlit.svg`  
 **Status:** preliminary concept only; not a trademark clearance opinion.
 
 ## What this asset is
 
-The SVG is a simple, one-colour pear silhouette with a narrow neck, fuller lower body, curved stem, and a leaf angled to the upper left. It was authored specifically for this repository. No Apple, Rockstar Games, Grand Theft Auto, or third-party logo artwork, fonts, or source files were copied or traced.
+The SVG assets are original pear-shaped concepts authored specifically for this repository. The flat mark has a narrow neck, fuller lower body, curved stem, upper-right leaf, and a single curved bite-shaped notch on the upper-right shoulder. The companion file presents that same silhouette as a dark emblem with a mint-white backlit halo.
 
-The design uses a general visual language—minimal, monochrome fruit iconography—rather than the Apple logo's exact silhouette. The bite has been deliberately omitted because the exact combination of the name "iPear" and a bitten-pear symbol appears in earlier third-party use.
+The design intentionally uses a generic fruit-emblem arrangement while keeping its pear body proportions and custom contour distinct. No Apple, Rockstar Games, Grand Theft Auto, or third-party logo artwork, fonts, or source files were copied or traced. The requested placement references are treated as broad visual cues only, not as a request to trace either existing logo.
+
+The bite motif increases the importance of the earlier third-party iPear findings below. Its presence in this design does not establish that the name or mark is available to use. The concept remains preliminary and should not be treated as cleared for launch.
 
 ## Important findings
 
