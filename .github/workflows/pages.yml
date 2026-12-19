@@ -25,6 +25,7 @@ jobs:
       - name: Validate device identification assets
         run: |
           node --check device.js
+          node --check install/installer.js
           python3 -m json.tool firmware/manifest.json >/dev/null
           test -f device.html
           test -f device.css
@@ -32,8 +33,8 @@ jobs:
         run: |
           mkdir -p dist
           cp index.html device.html styles.css device.css script.js device.js favicon.svg favicon.ico dist/
-          cp -R assets icons wallpapers boot firmware dist/
-          cp ASSET-GUIDE.md BRANDING.md DEVICE-INSTALLER.md INTEROP-STATUS.md dist/
+          cp -R assets icons wallpapers boot firmware install dist/
+          cp ASSET-GUIDE.md BRANDING.md DEVICE-INSTALLER.md INTEROP-STATUS.md INSTALLER.md dist/
           touch dist/.nojekyll
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v4
