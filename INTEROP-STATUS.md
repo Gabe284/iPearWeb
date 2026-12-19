@@ -7,7 +7,7 @@
 
 ## Executive result
 
-**Integration status: early browser-only layer implemented; hardware transport not implemented.** The website now identifies the browser-reported device family, parses an exposed iOS version, reports screen dimensions and feature support, and reads the firmware status manifest over same-origin XMLHttpRequest. It still has no USB device discovery, exact ProductType/board verification, local companion bridge, pairing, device command API, or device-side service.
+**Integration status: browser identification and installer preflight UI implemented; hardware transport not implemented.** The website now identifies the browser-reported device family, parses an exposed iOS version, reports screen dimensions and feature support, and reads the firmware status manifest over same-origin XMLHttpRequest. It still has no USB device discovery, exact ProductType/board verification, local companion bridge, pairing, device command API, or device-side service.
 
 This is a source audit, not a hardware test. No connected iPhone was used to validate a communication path.
 
@@ -147,6 +147,7 @@ Potential later operations (backup, package metadata, logs, recovery, restore) m
 | Static website | Done | GitHub Pages build and deployment succeeded. |
 | Legacy browser baseline | Researched | Use XHR/WebSocket; avoid WebUSB, Web Bluetooth, Web Serial, Web NFC, and Fetch. |
 | Browser feature detection | Implemented | device.html/device.js show user-agent, iOS-version, display and API capability hints locally. This is not hardware attestation. |
+| Browser installer UI | Implemented | `/install/` includes browser preflight, target/release panels and gated install steps. No USB session or flash action is active. |
 | Host bridge | Not started | Create a separate host-side service for Fedora/Linux and macOS. |
 | Normal-mode USB discovery | Not started | Integrate usbmuxd/libimobiledevice, then validate with the actual iPhone 4S. |
 | Recovery/DFU transport | Not started | Separate libirecovery/idevicerestore adapter and explicit safety gates. |
