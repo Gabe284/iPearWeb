@@ -1,34 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
   <title id="title">iPear backlit emblem</title>
-  <desc id="desc">The original iPear pear symbol shown as a dark silhouette with a soft mint-white backlit halo on a near-black background.</desc>
+  <desc id="desc">An original pear emblem with an upper-right leaf, curved stem, pear-shaped body, and a smooth upper-right bite, illuminated by a mint halo on a dark background.</desc>
   <defs>
-    <filter id="halo" x="-70%" y="-70%" width="240%" height="240%">
-      <feGaussianBlur stdDeviation="14"/>
+    <filter id="wide-glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="24"/>
     </filter>
-    <filter id="soft-halo" x="-70%" y="-70%" width="240%" height="240%">
-      <feGaussianBlur stdDeviation="30"/>
+    <filter id="edge-glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="9"/>
     </filter>
-    <g id="symbol" fill="currentColor">
-      <path d="M265 104 C237 66 193 50 155 62 C172 98 211 126 257 120 C234 101 209 88 185 82 C217 82 247 92 265 104Z"/>
-      <path d="M254 153 C250 126 262 101 287 81 C295 74 305 83 299 91 C278 111 273 132 279 153Z"/>
-      <path d="M256 149
-        C210 149 184 175 176 218
-        C168 266 148 300 118 344
-        C86 392 78 436 96 474
-        C118 516 178 542 256 546
-        C334 542 394 516 416 474
-        C434 436 426 392 394 344
-        C376 318 362 292 352 266
-        L320 250
-        L360 224
-        C352 180 316 151 274 149
-        C268 149 262 149 256 149Z"/>
-    </g>
   </defs>
   <rect width="512" height="512" rx="72" fill="#020705"/>
-  <g transform="translate(0 -35) scale(.94)">
-    <use href="#symbol" color="#6FFFC0" opacity=".85" filter="url(#soft-halo)"/>
-    <use href="#symbol" color="#A9FFD9" opacity=".95" filter="url(#halo)"/>
-    <use href="#symbol" fill="#010805"/>
+  <g transform="translate(0 6) scale(2)">
+    <g fill="#69FBC1" opacity=".75" filter="url(#wide-glow)">
+      <path d="M151 39 C158 17 178 11 194 19 C190 37 173 49 153 45 C164 36 178 27 188 23 C174 25 160 31 151 39Z"/>
+      <path d="M126 79 C125 65 132 52 145 42 C149 39 153 44 149 48 C140 56 136 67 139 80Z"/>
+      <path d="M128 73 C104 73 89 88 84 111 C80 133 74 152 59 174 C43 197 42 219 56 235 C70 251 97 256 128 256 C159 256 186 251 200 235 C214 219 213 198 197 174 C188 161 181 146 178 132 C166 129 158 119 158 107 C158 95 165 85 177 81 C164 75 147 73 128 73Z"/>
+    </g>
+    <g fill="#B8FFE5" opacity=".95" filter="url(#edge-glow)">
+      <path d="M151 39 C158 17 178 11 194 19 C190 37 173 49 153 45 C164 36 178 27 188 23 C174 25 160 31 151 39Z"/>
+      <path d="M126 79 C125 65 132 52 145 42 C149 39 153 44 149 48 C140 56 136 67 139 80Z"/>
+      <path d="M128 73 C104 73 89 88 84 111 C80 133 74 152 59 174 C43 197 42 219 56 235 C70 251 97 256 128 256 C159 256 186 251 200 235 C214 219 213 198 197 174 C188 161 181 146 178 132 C166 129 158 119 158 107 C158 95 165 85 177 81 C164 75 147 73 128 73Z"/>
+    </g>
+    <g fill="#010805">
+      <path d="M151 39 C158 17 178 11 194 19 C190 37 173 49 153 45 C164 36 178 27 188 23 C174 25 160 31 151 39Z"/>
+      <path d="M126 79 C125 65 132 52 145 42 C149 39 153 44 149 48 C140 56 136 67 139 80Z"/>
+      <path d="M128 73 C104 73 89 88 84 111 C80 133 74 152 59 174 C43 197 42 219 56 235 C70 251 97 256 128 256 C159 256 186 251 200 235 C214 219 213 198 197 174 C188 161 181 146 178 132 C166 129 158 119 158 107 C158 95 165 85 177 81 C164 75 147 73 128 73Z"/>
+    </g>
   </g>
 </svg>
