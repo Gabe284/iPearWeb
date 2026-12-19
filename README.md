@@ -1,42 +1,52 @@
 # iPearWeb
 
-A lightweight web portal project for legacy-device workflows, designed with the iPhone 4S and iOS 9.3.6 in mind.
+**iPearWeb is the firmware-development and installation portal for the iPhone 4S.** Its target is iPhone4,1 / N94AP / Apple A5 (S5L8940X) / ARMv7, using iOS 9.3.6 build 13G37 as the stock reference baseline.
 
-## Brand assets
+## Website
 
-The iPear identity uses a glossy, near-black forest-green pear, dimensional highlight/shadow layers, and mint-white eclipse lighting. The stem remains fixed; the leaf moves between left and right states on hover/focus. The bite is revealed interactively and can be locked by tapping/clicking.
+- [Firmware overview](https://gabe284.github.io/iPearWeb/)
+- [Browser installer](https://gabe284.github.io/iPearWeb/install/)
+- [Device compatibility](https://gabe284.github.io/iPearWeb/device.html)
 
-- [Interactive website](index.html)
-- [3D-style pear emblem source](assets/ipear-mark.svg)
-- [Website home icon](assets/ipear-home-icon.svg)
-- [Scalable favicon](favicon.svg)
-- [iPhone 4S lock-screen artwork](wallpapers/iphone4s-lock-screen.svg)
-- [iPhone 4S home-screen artwork](wallpapers/iphone4s-home-screen.svg)
-- [Boot-screen artwork preview](boot/ipear-boot-screen.svg)
-- [Device asset guide](ASSET-GUIDE.md)
+The site focuses on firmware release status, target compatibility, browser preflight, installation requirements and development workstreams. The pear mark is retained as a small brand identifier; artwork showcases and wallpaper/boot-image galleries are not part of the firmware interface.
+
+## Firmware source
+
+The engineering source and build pipeline are maintained separately:
+
+- [iphone4skernel repository](https://github.com/Gabe284/iphone4skernel)
+- [Custom kernel and IPSW build plan](https://github.com/Gabe284/iphone4skernel/blob/main/docs/custom-ipsw-build-plan.md)
+- [Project milestones](https://github.com/Gabe284/iphone4skernel/blob/main/docs/project-milestones.md)
+- [Project punchlist](https://github.com/Gabe284/iphone4skernel/blob/main/docs/project-punchlist.md)
+- [Target validation](https://github.com/Gabe284/iphone4skernel/blob/main/docs/target-validation.md)
+
+The kernel project currently has no completed replacement A5 kernel or validated custom IPSW. The public firmware manifest therefore reports development status and disables installation.
+
+## Current site capabilities
+
+- Browser-side device hints and capability reporting.
+- Firmware status loaded from `firmware/manifest.json` using XMLHttpRequest for legacy Safari compatibility.
+- A guided installer preflight page.
+- A separate device compatibility page.
+- GitHub Pages deployment through Actions.
+- CI validation of JavaScript syntax, the firmware manifest, and every local HTML link/asset reference.
+
+## What is not implemented
+
+- Exact USB hardware discovery and ProductType verification.
+- iPhone 4S DFU/recovery transport.
+- A local host bridge or on-device daemon.
+- Firmware download, restore, or flash operations.
+
+The installer must remain fail-closed until an exact-target custom IPSW has published hashes and provenance, has passed structural and restore-path validation, and has booted on physical iPhone4,1 hardware. A tested USB transport and a fresh hardware identity check are also required.
+
+## Documentation
+
+- [Installer architecture](INSTALLER.md)
+- [Device identity and release contract](DEVICE-INSTALLER.md)
+- [Browser/device intercommunication status](INTEROP-STATUS.md)
 - [Branding and preliminary rights review](BRANDING.md)
 
-The repository contains a multi-resolution `favicon.ico` and an actual 114×114 PNG touch icon for iPhone 4S-era Home Screen installation. The separately supplied downloadable asset package contains full-resolution 640×960 PNG wallpapers and boot artwork; those raster wallpaper/boot files are not yet stored in this Git repository.
+## Development
 
-## Firmware installer
-
-The firmware-first website now opens with [Install iPear](install/), a browser-guided installation experience for the iPhone 4S. It checks desktop-browser and secure-context capabilities, reads the public [firmware release manifest](firmware/manifest.json), and explains each installation stage. Firmware download and flashing remain disabled until the separate [iphone4skernel](https://github.com/Gabe284/iphone4skernel) project produces a matching, validated custom IPSW and the iPhone 4S USB transport is tested. See [INSTALLER.md](INSTALLER.md) for the installer architecture and release gates.
-
-Open [Device setup](device.html) to see browser-reported device hints and compatibility.
-
-## Browser/device integration
-
-See [INTEROP-STATUS.md](INTEROP-STATUS.md) for the browser/device communication audit, legacy Safari capabilities, proposed host bridge/device daemon architecture, security requirements, and milestone checklist.
-
-## Compatibility
-
-The website uses plain HTML, CSS, JavaScript and inline SVG. It avoids frameworks and has Flexbox fallbacks for older Safari. Hover/focus previews are supplemented by click/tap activation for touch devices.
-
-## Status
-
-- Brand concept: exploratory; not trademark-cleared.
-- Website shell: implemented.
-- Device raster package: prepared; see the companion asset ZIP.
-- GitHub Pages workflow: `.github/workflows/pages.yml` (requires Pages to be enabled in repository Settings).
-
-Do not treat the current name or mark as legally cleared for commercial use. Review [BRANDING.md](BRANDING.md) before public or commercial launch.
+The website uses plain HTML, CSS and ES5-compatible JavaScript. It avoids front-end frameworks and does not request USB permissions during browser preflight. The GitHub Pages workflow builds only the firmware-relevant public website files; original artwork source files and design notes remain in the repository but are not presented as user-facing website content.
