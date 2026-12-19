@@ -27,6 +27,6 @@ The website uses plain HTML, CSS, JavaScript and inline SVG. It avoids framework
 - Brand concept: exploratory; not trademark-cleared.
 - Website shell: implemented.
 - Device raster package: prepared; see the companion asset ZIP.
-- GitHub Pages workflow: available under `.github/workflows/pages.yml`.
+- GitHub Pages workflow: `.github/workflows/pages.yml` (requires Pages to be enabled in repository Settings).
 
 Do not treat the current name or mark as legally cleared for commercial use. Review [BRANDING.md](BRANDING.md) before public or commercial launch.
