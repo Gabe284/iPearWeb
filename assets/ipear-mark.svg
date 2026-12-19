@@ -1,29 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
-  <title id="title">iPear symbol</title>
-  <desc id="desc">Original pear emblem with an upper-right leaf, curved stem, wide lower body, and a single smooth bite-shaped notch on the upper-right edge.</desc>
-  <g fill="#0B5B2B">
-    <!-- Leaf sits above and to the right of the stem, with a custom narrow profile. -->
-    <path d="M151 39
-      C158 17 178 11 194 19
-      C190 37 173 49 153 45
-      C164 36 178 27 188 23
-      C174 25 160 31 151 39Z"/>
-    <!-- Short curved stem joins the pear crown to the leaf. -->
-    <path d="M126 79
-      C125 65 132 52 145 42
-      C149 39 153 44 149 48
-      C140 56 136 67 139 80Z"/>
-    <!-- Pear body has a tapered neck and fuller lower half. The bite is part of this custom outline. -->
-    <path d="M128 73
-      C104 73 89 88 84 111
-      C80 133 74 152 59 174
-      C43 197 42 219 56 235
-      C70 251 97 256 128 256
-      C159 256 186 251 200 235
-      C214 219 213 198 197 174
-      C188 161 181 146 178 132
-      C166 129 158 119 158 107
-      C158 95 165 85 177 81
-      C164 75 147 73 128 73Z"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 360" role="img" aria-labelledby="title desc">
+<title id="title">iPear 3D emblem</title>
+<desc id="desc">A glossy near-black green pear, with a left-leaning leaf and a fixed curved stem, surrounded by a mint eclipse rim.</desc>
+<defs>
+<linearGradient id="pear" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#173c24"/><stop offset=".22" stop-color="#0b2414"/><stop offset=".55" stop-color="#04120a"/><stop offset="1" stop-color="#010503"/></linearGradient>
+<radialGradient id="shine" cx="23%" cy="26%" r="75%"><stop stop-color="#8effba" stop-opacity=".32"/><stop offset=".28" stop-color="#3c9256" stop-opacity=".12"/><stop offset="1" stop-color="#001006" stop-opacity="0"/></radialGradient>
+<linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#285c38"/><stop offset=".34" stop-color="#0d2816"/><stop offset="1" stop-color="#010704"/></linearGradient>
+<linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c6ffe0" stop-opacity="0"/><stop offset=".42" stop-color="#baffd6" stop-opacity=".75"/><stop offset="1" stop-color="#5affad" stop-opacity=".04"/></linearGradient>
+<clipPath id="pearClip"><path d="M160 93 C124 93 102 117 94 153 C86 187 78 207 55 239 C32 271 31 301 51 322 C71 344 112 353 160 353 C208 353 249 344 269 322 C289 301 288 271 265 239 C242 207 234 187 226 153 C218 117 196 93 160 93Z"/></clipPath>
+</defs>
+<path d="M160 93 C124 93 102 117 94 153 C86 187 78 207 55 239 C32 271 31 301 51 322 C71 344 112 353 160 353 C208 353 249 344 269 322 C289 301 288 271 265 239 C242 207 234 187 226 153 C218 117 196 93 160 93Z" fill="url(#pear)" stroke="url(#rim)" stroke-width="1.5"/>
+<g clip-path="url(#pearClip)"><ellipse cx="111" cy="157" rx="106" ry="172" fill="url(#shine)"/><path d="M103 141 C91 181 81 209 58 244 C44 266 42 289 53 306" fill="none" stroke="#c2ffdc" stroke-width="5" stroke-linecap="round" opacity=".24"/></g>
+<path d="M157 99 C154 78 161 58 178 42 C183 37 190 43 185 49 C172 63 169 80 174 100Z" fill="#10281a" stroke="#7affb2" stroke-opacity=".23" stroke-width="1.2"/>
+<path d="M163 91 C162 72 169 57 180 47" fill="none" stroke="#c0ffdc" stroke-width="2" stroke-linecap="round" opacity=".45"/>
+<path d="M153 54 C132 27 103 25 82 39 C97 63 126 75 153 64 C141 53 126 45 112 41 C129 41 145 47 153 54Z" fill="url(#leaf)" stroke="#81ffb5" stroke-opacity=".45" stroke-width="1.2"/>
 </svg>
