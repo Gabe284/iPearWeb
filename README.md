@@ -18,6 +18,10 @@ The iPear identity uses a glossy, near-black forest-green pear, dimensional high
 
 The repository contains a multi-resolution `favicon.ico` and an actual 114×114 PNG touch icon for iPhone 4S-era Home Screen installation. The separately supplied downloadable asset package contains full-resolution 640×960 PNG wallpapers and boot artwork; those raster wallpaper/boot files are not yet stored in this Git repository.
 
+## Browser/device integration
+
+See [INTEROP-STATUS.md](INTEROP-STATUS.md) for the current browser/device communication audit, legacy Safari capability matrix, proposed host bridge/device daemon architecture, security requirements, and milestone checklist.
+
 ## Compatibility
 
 The website uses plain HTML, CSS, JavaScript and inline SVG. It avoids frameworks and has Flexbox fallbacks for older Safari. Hover/focus previews are supplemented by click/tap activation for touch devices.
