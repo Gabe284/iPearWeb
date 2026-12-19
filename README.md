@@ -2,20 +2,18 @@
 
 A lightweight web portal project for legacy-device workflows.
 
-## Brand asset
+## Brand assets
 
-The current draft symbol is an original, minimal pear silhouette:
+The project currently includes an original pear-shaped emblem with a tapered neck, fuller lower body, upper-right leaf, curved stem, and a custom single bite-shaped notch on the upper-right shoulder.
 
-![Pear symbol](assets/ipear-mark.svg)
+- [Flat vector mark](assets/ipear-mark.svg)
+- [Backlit presentation](assets/ipear-backlit.svg)
+- [Branding and preliminary rights review](BRANDING.md)
 
-Source: [assets/ipear-mark.svg](assets/ipear-mark.svg)
-
-The mark is intentionally a pear with a narrow neck and wider lower body. It does **not** use an Apple-shaped bite or reproduce Apple's logo. See [BRANDING.md](BRANDING.md) for the preliminary rights review and open clearance questions.
+The design uses a general fruit-emblem arrangement but does not trace Apple's or Rockstar Games' artwork. Name and mark clearance has not been established. Review the rights notes before public or commercial launch.
 
 ## Status
 
-- Brand symbol: preliminary draft committed.
+- Brand symbol: exploratory draft committed.
 - Name and mark clearance: **not established**.
 - Website implementation: to be developed.
-
-Do not treat this repository's current branding as legally cleared for commercial use. Review the name and mark in the intended territories and product classes before public launch or commercial distribution.
