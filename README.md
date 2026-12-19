@@ -18,9 +18,11 @@ The iPear identity uses a glossy, near-black forest-green pear, dimensional high
 
 The repository contains a multi-resolution `favicon.ico` and an actual 114×114 PNG touch icon for iPhone 4S-era Home Screen installation. The separately supplied downloadable asset package contains full-resolution 640×960 PNG wallpapers and boot artwork; those raster wallpaper/boot files are not yet stored in this Git repository.
 
-## Device identification and firmware status
+## Firmware installer
 
-Open [Device setup](device.html) to see locally detected browser/device hints and browser API support. Firmware availability is read from [firmware/manifest.json](firmware/manifest.json). The installer is deliberately disabled until the separate [iphone4skernel](https://github.com/Gabe284/iphone4skernel) project produces a matching, validated custom IPSW. See [DEVICE-INSTALLER.md](DEVICE-INSTALLER.md) for device identity and release requirements.
+The firmware-first website now opens with [Install iPear](install/), a browser-guided installation experience for the iPhone 4S. It checks desktop-browser and secure-context capabilities, reads the public [firmware release manifest](firmware/manifest.json), and explains each installation stage. Firmware download and flashing remain disabled until the separate [iphone4skernel](https://github.com/Gabe284/iphone4skernel) project produces a matching, validated custom IPSW and the iPhone 4S USB transport is tested. See [INSTALLER.md](INSTALLER.md) for the installer architecture and release gates.
+
+Open [Device setup](device.html) to see browser-reported device hints and compatibility.
 
 ## Browser/device integration
 
