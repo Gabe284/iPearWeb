@@ -31,3 +31,17 @@ The iPhone 4S display is 640 × 960 pixels. These wallpapers are authored at tha
 The boot logo file is artwork, not a universally installable boot-logo payload. Jailbreak boot-logo formats, image naming, transparency rules, and installation methods vary by boot chain and boot-logo package. Do not install it as a firmware image without matching the exact device-specific method.
 
 All artwork was generated for iPearWeb. No Apple or Rockstar logo artwork is embedded. The iPear name and final logo are not legally cleared; see [BRANDING.md](BRANDING.md).
+
+
+## GitHub Pages deployment
+
+The repository now includes `.github/workflows/pages.yml`, which assembles and deploys the static site when changes reach `main`.
+
+To enable publishing:
+1. Open repository Settings → Pages.
+2. Set the publishing source to GitHub Actions.
+3. Check Actions for the deployment result.
+
+The repository is currently private. GitHub Pages is available for public repositories on GitHub Free; publishing a private repository requires a qualifying paid plan such as Pro, Team, or Enterprise. Do not change this repository's visibility without considering that the published site is public. See the [GitHub Pages availability and limits](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits).
+
+The standard project-site URL, once publishing is enabled, is `https://gabe284.github.io/iPearWeb/`.
