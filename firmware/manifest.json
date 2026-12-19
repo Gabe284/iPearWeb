@@ -62,5 +62,24 @@
     ],
     "never_publish_stock_or_extracted_apple_firmware_as_a_custom_release": true,
     "never_enable_installation_from_user_agent_detection_alone": true
+  },
+  "installer": {
+    "experience": "browser_guided",
+    "status": "preflight_ui_only",
+    "host_computer_required": true,
+    "ios_safari_as_install_host": false,
+    "webusb": {
+      "secure_context_required": true,
+      "api_presence_check": true,
+      "iphone4_1_dfu_recovery_transport_validated": false,
+      "direct_device_selection_enabled": false
+    },
+    "host_bridge": {
+      "implemented": false,
+      "status": "planned"
+    },
+    "firmware_download_enabled": false,
+    "flash_enabled": false,
+    "reason": "No validated custom IPSW and no tested iPhone4,1 browser USB transport are currently available."
   }
 }
