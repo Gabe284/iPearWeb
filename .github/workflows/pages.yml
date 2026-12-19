@@ -22,22 +22,22 @@ jobs:
         uses: actions/checkout@v4
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
-      - name: Validate device identification assets
+      - name: Validate website scripts and manifest
         run: |
+          node --check dashboard.js
           node --check device.js
           node --check install/installer.js
           python3 -m json.tool firmware/manifest.json >/dev/null
-          test -f device.html
-          test -f device.css
-          test -f install/index.html
-          test -f install/installer.css
-          test -f INSTALLER.md
-      - name: Assemble static website
+          python3 scripts/validate_site.py
+      - name: Assemble firmware-focused website
         run: |
-          mkdir -p dist
-          cp index.html device.html styles.css device.css script.js device.js favicon.svg favicon.ico dist/
-          cp -R assets icons wallpapers boot firmware install dist/
-          cp ASSET-GUIDE.md BRANDING.md DEVICE-INSTALLER.md INTEROP-STATUS.md INSTALLER.md dist/
+          mkdir -p dist/assets dist/icons dist/firmware
+          cp index.html device.html styles.css dashboard.css dashboard.js device.css device.js favicon.svg favicon.ico dist/
+          cp assets/ipear-mark.svg dist/assets/
+          cp icons/apple-touch-icon-114.png dist/icons/
+          cp firmware/manifest.json dist/firmware/
+          cp -R install dist/
+          cp README.md INSTALLER.md DEVICE-INSTALLER.md INTEROP-STATUS.md dist/
           touch dist/.nojekyll
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v4
