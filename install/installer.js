@@ -62,6 +62,7 @@ function renderManifest(data) {
  if (ready && ipsw.product_type && ipsw.product_type !== "iPhone4,1") {
   setText("firmware-step-status","Target mismatch"); setClass("firmware-step-status","step-status status-locked");
  }
+ updateInstallGate();
 }
 function loadManifest() {
  if (typeof window.XMLHttpRequest !== "function") {
