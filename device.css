@@ -1,0 +1,48 @@
+.device-intro { max-width: 760px; padding: 44px 0 22px; margin: 0 auto; text-align: center; }
+.device-intro h1 { margin: 12px 0; font-size: 44px; letter-spacing: -2px; line-height: 1.1; }
+.device-intro h1 span { color: #9dffc5; }
+.device-lead { max-width: 620px; margin: 0 auto; color: #b0c1b5; font-size: 15px; line-height: 1.65; }
+.privacy-note { margin: 16px 0 0; color: #8ba294; font-size: 11px; }
+.device-grid { display: -webkit-flex; display: flex; -webkit-flex-wrap: wrap; flex-wrap: wrap; margin: 10px -10px 24px; }
+.device-card { -webkit-flex: 1 1 300px; flex: 1 1 300px; min-width: 0; margin: 10px; padding: 22px; border: 1px solid rgba(178,255,205,.13); border-radius: 15px; background: rgba(7,20,12,.84); }
+.card-heading { display: -webkit-flex; display: flex; -webkit-align-items: flex-start; align-items: flex-start; -webkit-justify-content: space-between; justify-content: space-between; gap: 12px; margin-bottom: 17px; }
+.card-heading .kicker { margin: 0 0 7px; font-size: 9px; }
+.device-card h2 { margin: 0; color: #effff4; font-size: 20px; letter-spacing: -.5px; }
+.state { display: inline-block; -webkit-flex-shrink: 0; flex-shrink: 0; border-radius: 20px; padding: 6px 9px; font-size: 9px; font-weight: 700; letter-spacing: .3px; text-transform: uppercase; }
+.state-neutral { color: #bad0c0; background: rgba(170,200,180,.12); }
+.state-success { color: #a5ffca; background: rgba(83,220,138,.13); }
+.state-warning { color: #ffd99b; background: rgba(220,160,72,.14); }
+.state-error { color: #ffb0a7; background: rgba(220,92,78,.14); }
+.device-facts { margin: 0 0 16px; }
+.device-facts div { display: -webkit-flex; display: flex; -webkit-justify-content: space-between; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid rgba(188,255,211,.075); }
+.device-facts dt { color: #91a798; font-size: 12px; }
+.device-facts dd { max-width: 62%; margin: 0; color: #e4f0e8; text-align: right; font-size: 12px; overflow-wrap: break-word; }
+.device-facts dd a, .reference-links a { color: #a6ffca; text-decoration: none; }
+.device-facts dd a:hover, .reference-links a:hover { text-decoration: underline; }
+.secondary-button, .install-button { display: inline-block; min-height: 38px; margin-top: 5px; padding: 9px 14px; border: 1px solid rgba(143,255,192,.3); border-radius: 8px; background: #0c1e12; color: #baffd4; font-family: inherit; font-size: 12px; font-weight: 650; cursor: pointer; }
+.secondary-button:hover { background: #14301d; }
+.install-button { width: 100%; min-height: 44px; border-color: rgba(220,160,72,.22); background: rgba(220,160,72,.08); color: #a99b82; cursor: not-allowed; }
+.capability-list { margin: 0; padding: 0; list-style: none; }
+.capability-list li { display: -webkit-flex; display: flex; -webkit-justify-content: space-between; justify-content: space-between; gap: 10px; padding: 9px 0; border-bottom: 1px solid rgba(188,255,211,.075); color: #c7d7cc; font-size: 12px; }
+.capability-result { color: #a5ffca; font-size: 11px; font-weight: 650; }
+.capability-result.no { color: #d6a08f; }
+.small-note { margin: 13px 0 0; color: #82968a; font-size: 10px; line-height: 1.6; }
+.target-line { display: -webkit-flex; display: flex; -webkit-flex-wrap: wrap; flex-wrap: wrap; gap: 7px; margin: 0 0 12px; }
+.target-chip { display: inline-block; padding: 5px 8px; border: 1px solid rgba(143,255,192,.17); border-radius: 5px; color: #a8e8bc; font-size: 10px; letter-spacing: .2px; }
+.firmware-card { border-color: rgba(230,176,103,.2); }
+.next-steps { margin: 0 0 45px; }
+.next-steps h2 { margin: 6px 0 12px; font-size: 22px; }
+.next-steps > p:not(.kicker) { color: #b0c1b5; font-size: 13px; line-height: 1.7; }
+.next-steps ol { padding-left: 20px; color: #d0ddd4; font-size: 12px; line-height: 1.9; }
+.reference-links { font-size: 11px !important; }
+@media screen and (max-width: 680px) {
+.device-intro { padding: 32px 6px 16px; }
+.device-intro h1 { font-size: 36px; letter-spacing: -1.5px; }
+.device-lead { font-size: 14px; }
+.device-grid { display: block; margin: 5px 0 20px; }
+.device-card { margin: 10px 0; padding: 18px; }
+.device-card h2 { font-size: 18px; }
+.device-facts div { display: block; }
+.device-facts dd { max-width: none; margin-top: 5px; text-align: left; }
+.state { font-size: 8px; }
+}
