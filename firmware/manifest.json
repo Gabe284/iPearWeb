@@ -85,10 +85,18 @@
   "release_estimate": {
     "scope": "first fully validated public custom IPSW release",
     "as_of": "2026-12-24",
-    "time_to_release": "12+ months",
-    "window": "Late 2027 or later",
+    "baseline_from_iphone4skernel": "About 12 months, inferred from the remaining core engineering milestones; no committed date is published in that repository.",
+    "schedule_buffer": "Additional 1-2 months",
+    "time_to_release": "13-14 months including buffer",
+    "window": "January-February 2028",
     "confidence": "Low confidence",
-    "summary": "Planning estimate only, not a committed date. The ARMv7/S5L8940X-compatible kernel source and build path remains blocked. Custom IPSW assembly, restore-path validation, physical boot testing, and a trusted installer host bridge still need to be completed.",
+    "basis": [
+      "The A5/S5L8940X-compatible kernel source and build path remains blocked (M5).",
+      "Custom IPSW construction remains blocked on the kernel and preflight tooling (M6).",
+      "Integrated device acceptance and release work has not started (M9).",
+      "Restore-path validation, physical boot testing, and a trusted installer host bridge remain outstanding."
+    ],
+    "summary": "Planning estimate derived from the iphone4skernel engineering roadmap: approximately 12 months for the remaining core work, with an additional 1-2 month contingency. This is not a committed release date and may move as blockers are resolved.",
     "not_a_commitment": true
   }
 }
