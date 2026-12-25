@@ -81,5 +81,14 @@
     "firmware_download_enabled": false,
     "flash_enabled": false,
     "reason": "No validated custom IPSW and no tested iPhone4,1 browser USB transport are currently available."
+  },
+  "release_estimate": {
+    "scope": "first fully validated public custom IPSW release",
+    "as_of": "2026-12-24",
+    "time_to_release": "12+ months",
+    "window": "Late 2027 or later",
+    "confidence": "Low confidence",
+    "summary": "Planning estimate only, not a committed date. The ARMv7/S5L8940X-compatible kernel source and build path remains blocked. Custom IPSW assembly, restore-path validation, physical boot testing, and a trusted installer host bridge still need to be completed.",
+    "not_a_commitment": true
   }
 }
