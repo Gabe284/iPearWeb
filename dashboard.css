@@ -82,3 +82,4 @@
  .target-specs { gap:0 13px; }
  .dashboard-footer { padding:13px 0; line-height:1.8; display:block; text-align:center; }
 }
+.release-summary .estimate-note { margin:11px 0 0; padding-top:10px; border-top:1px solid rgba(188,255,211,.07); color:#93a99a; font-size:10px; line-height:1.6; }
