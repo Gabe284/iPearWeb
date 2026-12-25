@@ -51,6 +51,14 @@ function loadStatus() {
   setText("release-status",(data.installation&&data.installation.message)||"No validated firmware release is published.");
   if (data.stock_reference) { setText("base-firmware",data.stock_reference.ios_version+" · "+data.stock_reference.build); }
   setText("ipsw-status",ipsw.status_label||"Not available");
+  if (releaseReady) {
+   setText("release-estimate","Available now");
+   setText("release-estimate-note","A validated public firmware release is available.");
+  } else {
+   var estimate=data.release_estimate||{};
+   setText("release-estimate",estimate.window||"Not estimated");
+   setText("release-estimate-note",(estimate.time_to_release||"Timing unknown")+" · "+(estimate.confidence||"Unrated confidence")+". "+(estimate.summary||"No release estimate is currently available."));
+  }
   setStatus("kernel-status",kernel.status_label||"Unknown",kernel.status==="built"&&isSha256(kernel.sha256));
   setStatus("package-status",ipsw.status_label||"Unknown",gates.packaged===true&&isSha256(ipsw.sha256));
   setStatus("validation-status",validationReady?"Passed":"Pending",validationReady&&releaseReady);
